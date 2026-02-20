@@ -1,0 +1,19 @@
+{
+  "name": "webflow-site-auditor-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for auditing Webflow sites — SEO, accessibility, performance, and broken links",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "webflow-auditor": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "cheerio": "^1.0.0",
+    "zod": "^3.23.8"
+  }
+}
